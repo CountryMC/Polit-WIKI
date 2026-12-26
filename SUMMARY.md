@@ -32,6 +32,7 @@
 * [🧙‍♂️ Религия p](towns/religion.md)
 * [📬 Всемирный Конгресс p](towns/kongress.md)
 * [🐎 Торговый обоз p](towns/oboz.md)
+* [🗼 Чудеса](towns/chudesa.md)
 
 ## Государства <a href="#nations" id="nations"></a>
 
